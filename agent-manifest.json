@@ -6,7 +6,9 @@
       "front_man": "grantradar_assistant",
       "hocon": "./comp_radar.network.json",
       "description": "Ask about tracked cash competitions, bounties, grants and gigs, and manage your watchlist.",
-      "tags": ["agentified-website"],
+      "tags": [
+        "agentified-website"
+      ],
       "sample_queries": [
         "What cash competitions close in January?",
         "Which listings fit someone who builds LLM agents?",
@@ -42,7 +44,10 @@
       {
         "network": "comp_radar",
         "front_man": "grantradar_assistant",
-        "aliases": ["comp_radar", "grantradar_assistant"],
+        "aliases": [
+          "comp_radar",
+          "grantradar_assistant"
+        ],
         "url": "comp_radar"
       }
     ],
@@ -61,7 +66,7 @@
   },
   "actions": {
     "version": 1,
-    "module": "./site-actions.js",
+    "module": "./site-actions.js?v=1",
     "bridge": "./bridge/action-bridge.html",
     "agentTools": [
       "get_radar_state",
