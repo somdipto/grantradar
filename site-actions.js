@@ -111,4 +111,6 @@ class SiteActions {
   }
 }
 
+// The runtime calls the module's registerActions export.
+export const registerActions = SiteActions.registerActions;
 export default SiteActions;
