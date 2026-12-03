@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "comp_radar",
+      "front_man": "grantradar_assistant",
+      "aliases": [
+        "comp_radar",
+        "grantradar_assistant"
+      ],
+      "url": "comp_radar"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

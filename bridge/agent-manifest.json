@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "comp_radar"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

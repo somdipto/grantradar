@@ -1,0 +1,26 @@
+:root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#16a34a; --bg:#f8fafc; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: ui-sans-serif, system-ui, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+header { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.5rem; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; }
+.brand { font-weight:800; font-size:1.25rem; color:var(--ink); text-decoration:none; }
+.brand span { color:var(--accent); }
+nav a { margin-left:1rem; color:var(--muted); text-decoration:none; }
+main { max-width:960px; margin:0 auto; padding:1.5rem; }
+section { margin-bottom:2.5rem; }
+.intro h1 { font-size:2.4rem; line-height:1.15; margin:.2rem 0; }
+.eyebrow { text-transform:uppercase; letter-spacing:.08em; font-size:.8rem; color:var(--accent); font-weight:700; }
+.demo-note { background:#ecfdf5; border:1px solid #bbf7d0; padding:.5rem .75rem; border-radius:.5rem; font-size:.9rem; }
+.filters { display:flex; gap:1rem; margin:.75rem 0; }
+.filters select { margin-left:.4rem; padding:.25rem .5rem; }
+table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); font-size:.92rem; }
+td button { margin-right:.5rem; padding:.2rem .6rem; border:1px solid var(--accent); background:#fff; color:var(--accent); border-radius:.4rem; cursor:pointer; }
+td button:hover { background:var(--accent); color:#fff; }
+td a { color:var(--accent); font-size:.85rem; }
+#watch-items button { margin-left:.5rem; padding:.1rem .5rem; border:1px solid var(--line); background:#fff; border-radius:.4rem; cursor:pointer; }
+.assistant { background:#fff; border:1px solid var(--line); border-radius:.75rem; padding:1rem 1.25rem; }
+.assistant-note { font-size:.85rem; color:var(--muted); }
+#assistant-status { font-size:.85rem; color:var(--muted); }
+.assistant-tools { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin:.5rem 0; }
+footer { border-top:1px solid var(--line); padding:1rem 1.5rem; color:var(--muted); font-size:.85rem; }
+footer a { color:var(--accent); }

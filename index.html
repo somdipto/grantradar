@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GrantRadar: a live board of cash competitions, bounties and grants for builders, tracked by Dan Lab, with an assistant.">
+    <title>GrantRadar · cash opportunities for builders</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#">Grant<span>Radar</span></a>
+      <nav aria-label="Main navigation"><a href="#board">Board</a><a href="#watchlist">Watchlist</a><a href="#about">About</a><a href="#assistant">Ask</a></nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="welcome">
+        <p class="eyebrow">tracked by Dan Lab's radar agent</p>
+        <h1 id="welcome">Cash for builders.<br>Zero fees, ever.</h1>
+        <p>Every listing here is free to enter, pays cash, and was verified by a human-run agent pipeline.</p>
+        <p id="freshness-note" class="demo-note">Snapshot updated daily. Always confirm deadlines and rules on the official page before you invest time.</p>
+      </section>
+      <section id="board" aria-labelledby="board-heading">
+        <h2 id="board-heading">Open opportunities</h2>
+        <p id="board-note">Filter by kind or skill. Watchlisting stores only in your browser.</p>
+        <div class="filters" role="group" aria-label="Filters">
+          <label>Kind
+            <select id="filter-kind">
+              <option value="">All</option>
+              <option value="competition">Competitions</option>
+              <option value="bounty">Bounties</option>
+              <option value="grant">Grants</option>
+              <option value="freelance">Freelance</option>
+            </select>
+          </label>
+          <label>Skill
+            <select id="filter-skill">
+              <option value="">All</option>
+              <option value="llm">LLM / agents</option>
+              <option value="fullstack">Full-stack</option>
+              <option value="android">Android</option>
+              <option value="voice">Voice AI</option>
+              <option value="ml">ML / data</option>
+            </select>
+          </label>
+        </div>
+        <table id="board-table">
+          <thead><tr><th>Name</th><th>Kind</th><th>Prize</th><th>Deadline</th><th>Skills</th><th></th></tr></thead>
+          <tbody id="board-rows"></tbody>
+        </table>
+        <noscript>Please enable JavaScript to view the board.</noscript>
+      </section>
+      <section id="watchlist" aria-labelledby="watchlist-heading">
+        <h2 id="watchlist-heading">Your watchlist <span id="watch-count"></span></h2>
+        <p id="watch-note">Saved in this browser only. Nothing leaves your device except chats with the assistant below, which go to the LLM provider you pick.</p>
+        <ul id="watch-items"></ul>
+      </section>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About this board</h2>
+        <p id="about-note">GrantRadar is a Dan Lab project. Listings are checked for: no entry fee, cash payout (no crypto-only, no credits), a real sponsoring organization, and an active page. We do not apply for you and we do not share your data.</p>
+        <p id="contact-note">Contact: team@danlab.dev</p>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask GrantRadar</h2>
+        <p>Ask what closes soon, what fits your skills, or let the assistant manage your watchlist.</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer><p>Built by <a href="https://danlab.dev">Dan Lab</a> for the Open Agentic Web.</p></footer>
+  </body>
+</html>
